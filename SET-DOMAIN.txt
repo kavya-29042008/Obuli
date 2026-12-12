@@ -1,0 +1,5 @@
+The website address is already set to https://vivekafinancialservicessalem.in in sitemap.xml, robots.txt and the page canonical tags.
+If you register a different address, replace it in those files (Notepad: Edit > Replace). Then in Google Search Console add the property and submit https://vivekafinancialservicessalem.in/sitemap.xml
+
+LOGOS: put the official logo files in the images folder named lic-logo.png and star-health-logo.png (get them from the companies' official agent/brand resources and follow their usage guidelines). Until then a neat text badge is shown.
+FAMILY PHOTO: save your chosen joint-family photograph as images/joint-family.jpg (landscape, about 1600x800). Until then an illustration is shown.
